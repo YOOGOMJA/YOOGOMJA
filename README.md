@@ -22,8 +22,8 @@ Currently at Dable (since Jan 2026), building frontend products and improving ho
 - Reduced the JavaScript bundle sent in over-the-air updates by **83.51%** through compression.
 
 ### Developer Workflow at Dable
-- Built a way to open the repositories needed for a ticket together. Teammates used it repeatedly to start work spanning multiple repositories.
+- Built a way to open the repositories needed for a ticket together. A teammate used it repeatedly to start work spanning multiple repositories.
 
 ### LottieFiles Open Source Contribution
-- Contributed to open-source improvements in the LottieFiles ecosystem.
-- Contributed to lottiefiles/dotlottie-react-native ([v0.6.1](https://github.com/LottieFiles/dotlottie-react-native/releases/tag/v0.6.1), [#24](https://github.com/LottieFiles/dotlottie-react-native/pull/24), [#25](https://github.com/LottieFiles/dotlottie-react-native/pull/25)).
+- Fixed a crash when closing a React Native screen with a dotLottie animation on Android ([merged PR #23](https://github.com/LottieFiles/dotlottie-react-native/pull/23)).
+- Fixed duplicate animation event registration warnings on iOS ([merged PR #25](https://github.com/LottieFiles/dotlottie-react-native/pull/25)).
