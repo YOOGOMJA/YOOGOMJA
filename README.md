@@ -12,21 +12,17 @@
 I build mobile products and improve the platforms teams use to ship them.
 
 Frontend engineer with 9+ years of experience across React Native, TypeScript, and Node.js.
-Currently at Dable (since Jan 2026), focused on AI-assisted delivery workflows and developer platform improvements.
+Currently at Dable (since Jan 2026), building frontend products and improving how engineers start work across repositories.
 
 ## Selected Impact & Work
 
-### GCOO (context: 1.5M MAU app)
-- Improved polygon rendering time by **58.19%** and reduced release time by **76.6%**.
-- Reduced mobile asset size by **83.51%** through compression-based delivery improvements.
+### GCOO
+- Reduced average map-area lookup time from **1,425 ms to 477 ms** by using a spatial index to query only areas visible on the map.
+- Automated iOS and Android builds and store uploads, reducing that work from **30 minutes to 7 minutes**, excluding store review.
+- Reduced the JavaScript bundle sent in over-the-air updates by **83.51%** through compression.
 
-### AI Delivery Pipeline at Dable
-- Built an AI-assisted workflow from Jira analysis to Playwright-based validation.
-- Reduced widget implementation time by **over 90%** and issue investigation time by **90%**.
-
-### Mobile Platform Template
-- Built a shared mobile template with Turborepo, Expo, and FSD.
-- Reduced project setup time from **2 weeks to 3 days**.
+### Developer Workflow at Dable
+- Built a way to open the repositories needed for a ticket together. Teammates used it repeatedly to start work spanning multiple repositories.
 
 ### LottieFiles Open Source Contribution
 - Contributed to open-source improvements in the LottieFiles ecosystem.
