@@ -22,8 +22,8 @@ React Native, TypeScript, Node.js 중심 9년+ 경력.
 - 코드 압축으로 무선 업데이트에 전송하는 JavaScript 번들 크기를 **83.51%** 줄였습니다.
 
 ### 데이블 개발 환경
-- 티켓에 필요한 저장소를 한 번에 여는 환경을 만들었습니다. 팀원들은 여러 저장소를 함께 수정하는 티켓에 착수할 때 이 환경을 반복 사용했습니다.
+- 티켓에 필요한 저장소를 한 번에 여는 환경을 만들었습니다. 동료가 여러 저장소를 함께 수정하는 티켓에 착수할 때 이 환경을 반복 사용했습니다.
 
 ### LottieFiles 오픈소스 기여
-- LottieFiles 생태계 관련 오픈소스 개선 작업에 기여했습니다.
-- lottiefiles/dotlottie-react-native에 기여했습니다 ([v0.6.1](https://github.com/LottieFiles/dotlottie-react-native/releases/tag/v0.6.1), [#24](https://github.com/LottieFiles/dotlottie-react-native/pull/24), [#25](https://github.com/LottieFiles/dotlottie-react-native/pull/25)).
+- Android에서 dotLottie 애니메이션이 있는 React Native 화면을 닫을 때 앱이 종료되던 문제를 수정했습니다 ([병합된 PR #23](https://github.com/LottieFiles/dotlottie-react-native/pull/23)).
+- iOS에서 애니메이션 이벤트가 중복 등록되며 경고가 뜨던 문제를 수정했습니다 ([병합된 PR #25](https://github.com/LottieFiles/dotlottie-react-native/pull/25)).
